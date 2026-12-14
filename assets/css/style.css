@@ -1,0 +1,627 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+    --green: #42151d;
+    --green2: #642532;
+    --orange: #c18a35;
+    --cream: #fbf4e8;
+    --ink: #2b2020;
+    --muted: #74786f;
+    --line: #e6e0d5;
+}
+
+/* Global Styles */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: var(--ink);
+    font-family: 'DM Sans', Arial, sans-serif;
+    line-height: 1.65;
+    background: #fff;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Top Information Bar */
+.topline {
+    display: flex;
+    justify-content: space-between;
+    padding: 9px 6.5%;
+    background: var(--green);
+    color: #e9e5d9;
+    font-size: 12px;
+    letter-spacing: .08em;
+}
+
+/* Header */
+.site-header {
+    height: auto;
+    min-height: 86px;
+    padding: 14px 6.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 3px 18px #1111;
+    transition: box-shadow .25s ease;
+}
+
+.brand {
+    display: flex;
+    gap: 11px;
+    align-items: center;
+    font-weight: 700;
+    letter-spacing: .14em;
+    font-size: 16px;
+    line-height: 1.2;
+}
+
+.brand small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: .3em;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+.brand-mark {
+    width: 43px;
+    height: 43px;
+    border: 1px solid var(--orange);
+    color: var(--orange);
+    display: grid;
+    place-items: center;
+    font-family: 'Playfair Display';
+    font-size: 18px;
+    letter-spacing: 0;
+}
+
+/* Navigation */
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: var(--orange);
+}
+
+.nav .nav-cta,
+.button {
+    background: #b9512b;
+    color: #fff;
+    padding: 13px 20px;
+    border-radius: 2px;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: 0;
+    font-size: 25px;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 590px;
+    background:
+        linear-gradient(90deg, #101c17e8, #101c1760),
+        url('../images/food-pasta.webp') center/cover;
+    display: flex;
+    align-items: center;
+    color: #fff;
+    padding: 90px 9%;
+}
+
+.hero-inner {
+    max-width: 680px;
+}
+
+.eyebrow {
+    color: var(--orange);
+    text-transform: uppercase;
+    letter-spacing: .2em;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.hero h1,
+.page-hero h1 {
+    font: 600 clamp(42px, 6vw, 76px)/1.08 'Playfair Display', Georgia, serif;
+    margin: 16px 0 20px;
+}
+
+.hero p {
+    max-width: 530px;
+    color: #f2eee5;
+    font-size: 17px;
+    margin-bottom: 32px;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: .04em;
+}
+
+.button.outline {
+    background: transparent;
+    border: 1px solid #fff;
+    margin-left: 10px;
+}
+
+/* Sections */
+.section {
+    padding: 86px 8%;
+}
+
+.section.soft {
+    background: var(--cream);
+}
+
+.section-head {
+    max-width: 700px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+
+.section h2,
+.content h2 {
+    font: 600 clamp(30px, 4vw, 46px)/1.15 'Playfair Display', Georgia, serif;
+    margin: 8px 0 16px;
+}
+
+.section-head p,
+.muted {
+    color: var(--muted);
+}
+
+/* Two Column Layout */
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.photo {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+}
+
+.photo.tall {
+    height: 520px;
+}
+
+/* Grids */
+.feature-grid,
+.dish-grid,
+.offer-grid,
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* Cards */
+.feature,
+.dish,
+.offer,
+.news-card {
+    background: #fff;
+    padding: 28px;
+    border: 1px solid var(--line);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.feature .number {
+    font: 600 30px 'Playfair Display';
+    color: var(--orange);
+}
+
+.dish {
+    padding: 0;
+    overflow: hidden;
+}
+
+.dish img,
+.news-card img {
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.dish-body,
+.news-body {
+    padding: 22px;
+}
+
+.dish h3,
+.feature h3,
+.offer h3,
+.news-card h3 {
+    font: 600 22px 'Playfair Display';
+    margin: 8px 0;
+}
+
+.price {
+    color: var(--orange);
+    font-weight: 700;
+}
+
+/* Page Hero */
+.page-hero {
+    padding: 90px 8%;
+    background:
+        linear-gradient(90deg, #17231de8, #17231d8c),
+        url('../images/dining.webp') center 48%/cover;
+    color: white;
+}
+
+.page-hero h1 {
+    font-size: clamp(40px, 5vw, 62px);
+    max-width: 760px;
+}
+
+.page-hero p {
+    max-width: 650px;
+    color: #eee;
+}
+
+/* Content */
+.content {
+    max-width: 1100px;
+    margin: auto;
+    padding: 75px 25px;
+}
+
+.content p {
+    color: #62675f;
+}
+
+.content h3 {
+    font: 600 25px 'Playfair Display';
+}
+
+.list {
+    padding-left: 20px;
+    color: #62675f;
+}
+
+/* CTA Section */
+.cta-band {
+    background: var(--green);
+    color: white;
+    padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.cta-band h2 {
+    font: 600 34px 'Playfair Display';
+    margin: 0;
+}
+
+.cta-band p {
+    color: #ddd;
+}
+
+/* Menu */
+.menu-category {
+    margin: 45px 0;
+}
+
+.menu-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    border-bottom: 1px solid var(--line);
+    padding: 17px 0;
+}
+
+.menu-row h3 {
+    font: 600 20px 'Playfair Display';
+    margin: 0;
+}
+
+.menu-row p {
+    margin: 4px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Forms */
+.form {
+    display: grid;
+    gap: 14px;
+}
+
+.form input,
+.form select,
+.form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--line);
+    font: inherit;
+    background: #fff;
+}
+
+.form textarea {
+    min-height: 120px;
+}
+
+.form button {
+    border: 0;
+    cursor: pointer;
+    font: inherit;
+}
+
+/* Footer */
+.footer {
+    background: #111b16;
+    color: #eee;
+    padding: 65px 8% 22px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 35px;
+}
+
+.footer p,
+.footer a {
+    color: #c3c8c1;
+    font-size: 14px;
+}
+
+.footer h3 {
+    font: 600 19px 'Playfair Display';
+    color: #fff;
+}
+
+.footer-grid > div > a:not(.brand) {
+    display: block;
+    margin: 8px 0;
+}
+
+.brand.light {
+    color: #fff;
+}
+
+.brand.light small {
+    color: #b6bcb5;
+}
+
+.footer-button {
+    display: inline-block;
+    border: 1px solid var(--orange);
+    padding: 9px 15px;
+}
+
+.copyright {
+    border-top: 1px solid #ffffff22;
+    margin-top: 45px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    color: #aab1a9;
+    font-size: 12px;
+}
+
+.copyright a {
+    font-size: 12px;
+}
+
+/* Tags and Notices */
+.tag {
+    color: var(--orange);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .14em;
+    font-weight: 700;
+}
+
+.notice {
+    padding: 16px;
+    background: #f5eee2;
+    border-left: 3px solid var(--orange);
+    color: #5c5d55;
+    margin: 20px 0;
+}
+
+/* Hover Animations */
+.dish:hover,
+.feature:hover,
+.offer:hover,
+.news-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 36px rgba(30, 20, 10, .12);
+}
+
+/* Scroll Reveal Animation */
+.reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity .65s ease, transform .65s cubic-bezier(.2, .7, .2, 1);
+}
+
+.reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsive: Tablets */
+@media (max-width: 980px) {
+    .nav {
+        gap: 12px;
+    }
+
+    .nav a {
+        font-size: 12px;
+    }
+
+    .feature-grid,
+    .dish-grid,
+    .offer-grid,
+    .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Responsive: Mobile */
+@media (max-width: 760px) {
+    .topline {
+        font-size: 10px;
+        padding: 8px 5%;
+        gap: 12px;
+    }
+
+    .site-header {
+        padding: 12px 5%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #fff;
+        padding: 20px 6%;
+        box-shadow: 0 10px 15px #0001;
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .nav.open {
+        display: flex;
+    }
+
+    .nav .nav-cta {
+        text-align: center;
+    }
+
+    .hero {
+        min-height: 540px;
+        padding: 70px 7%;
+    }
+
+    .section {
+        padding: 65px 7%;
+    }
+
+    .two-col {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .photo,
+    .photo.tall {
+        height: 330px;
+    }
+
+    .feature-grid,
+    .dish-grid,
+    .offer-grid,
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-hero {
+        padding: 75px 7%;
+    }
+
+    .cta-band {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .footer {
+        padding: 50px 7% 20px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+    }
+
+    .copyright {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Responsive: Small Mobile */
+@media (max-width: 420px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .topline span:last-child {
+        display: none;
+    }
+
+    .button.outline {
+        margin: 12px 0 0;
+    }
+}
+
+/* Performance-Friendly Image Handling */
+img[loading="lazy"] {
+    content-visibility: auto;
+}
+
+/* Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}

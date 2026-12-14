@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.yourdomain.com/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.yourdomain.com/about.php</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.yourdomain.com/menu.php</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.yourdomain.com/offers.php</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.yourdomain.com/space.php</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.yourdomain.com/catering.php</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.yourdomain.com/gift-cards.php</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.yourdomain.com/news.php</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.yourdomain.com/contact.php</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.yourdomain.com/privacy.php</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.yourdomain.com/terms.php</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.yourdomain.com/article-pasta.php</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.yourdomain.com/article-seasonal.php</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.yourdomain.com/article-sharing.php</loc><changefreq>monthly</changefreq></url>
+</urlset>

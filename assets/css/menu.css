@@ -1,0 +1,221 @@
+/* Menu page styles */
+
+.menu-intro {
+    max-width: 850px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.menu-intro h2 {
+    margin-bottom: 15px;
+}
+
+.menu-intro p {
+    line-height: 1.8;
+}
+
+.menu-category {
+    margin: 55px 0;
+}
+
+.menu-category-heading {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(190, 150, 85, .35);
+}
+
+.menu-category-heading h2 {
+    margin: 7px 0 0;
+}
+
+.menu-dishes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.menu-dish-card {
+    overflow: hidden;
+    border-radius: 15px;
+    background: #fff;
+    border: 1px solid rgba(120, 90, 50, .13);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .07);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.menu-dish-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .13);
+}
+
+.menu-dish-image {
+    position: relative;
+    height: 210px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #ead7b6, #a86b3c);
+}
+
+.menu-dish-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.menu-dish-card:hover .menu-dish-image img {
+    transform: scale(1.07);
+}
+
+.menu-dish-image.image-fallback::after {
+    content: "Rasoi Royale";
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    background: linear-gradient(135deg, #8b4c26, #d39b55);
+}
+
+.menu-dish-content {
+    padding: 20px;
+}
+
+.menu-dish-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.menu-dish-title-row h3 {
+    margin: 0;
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+.menu-dish-price {
+    flex-shrink: 0;
+    color: #a66b2e;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.menu-dish-content p {
+    margin: 0;
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.menu-dish-tag {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 5px 10px;
+    border-radius: 30px;
+    background: #f7efe4;
+    color: #93602e;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .7px;
+    text-transform: uppercase;
+}
+
+.menu-dish-tag.veg {
+    background: #e9f6ed;
+    color: #31834b;
+}
+
+.menu-dish-tag.nonveg {
+    background: #fbece9;
+    color: #b34b3d;
+}
+
+.menu-notice {
+    margin: 25px 0 40px;
+    padding: 16px 20px;
+    border-left: 4px solid #b98242;
+    border-radius: 5px;
+    background: #faf4eb;
+    color: #70583e;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.menu-ordering-note {
+    margin-top: 45px;
+    padding: 25px;
+    border-radius: 12px;
+    background: #faf5ed;
+    line-height: 1.8;
+}
+
+.menu-stats {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.menu-stat {
+    text-align: center;
+}
+
+.menu-stat strong {
+    display: block;
+    color: #a66b2e;
+    font-size: 27px;
+}
+
+.menu-stat span {
+    color: #777;
+    font-size: 13px;
+}
+
+@media (max-width: 950px) {
+    .menu-dishes-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .menu-dishes-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .menu-dish-image {
+        height: 220px;
+    }
+
+    .menu-category {
+        margin: 40px 0;
+    }
+
+    .menu-dish-content {
+        padding: 17px;
+    }
+
+    .menu-stats {
+        gap: 20px;
+    }
+}
+
+/* Menu card motion and responsive image fallback */
+.menu-dish-card{transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease;}
+.menu-dish-card:hover{transform:translateY(-7px);box-shadow:0 18px 38px rgba(45,25,15,.14);border-color:rgba(166,107,46,.35);}
+.menu-dish-image img{transition:transform .55s ease;will-change:transform;}
+.menu-dish-card:hover .menu-dish-image img{transform:scale(1.045);}
+.menu-dish-image{background:#f3ece1;overflow:hidden;}
+.menu-dish-image img{width:100%;height:100%;object-fit:cover;}
+.menu-dish-image.image-fallback{display:grid;place-items:center;min-height:220px;background:linear-gradient(135deg,#f7efe2,#e9d8bd);}
+.menu-dish-image.image-fallback::after{content:"Rasoi Royale";font-family:Georgia,serif;font-size:22px;letter-spacing:.08em;color:#8a633b;}
+.menu-category-heading{position:relative;}
+.menu-category-heading:after{content:"";display:block;width:62px;height:3px;margin-top:14px;background:#c18a35;transform-origin:left;transition:width .35s ease;}
+.menu-category:hover .menu-category-heading:after{width:105px;}
+@media(prefers-reduced-motion:reduce){.menu-dish-card,.menu-dish-image img,.menu-category-heading:after{transition:none!important}}
